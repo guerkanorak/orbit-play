@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1795982349|5028154';
+const CACHE_VERSION = '1795987022|3874802';
 /** @type {string} */
 const CACHE_PREFIX = 'ORBIT-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
